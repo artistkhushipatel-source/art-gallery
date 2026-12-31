@@ -10,20 +10,20 @@
       font-family: 'Georgia', serif;
       background-color: #faf9f6;
       color: #1c1c1c;
-      line-height: 1.6;
-      padding: 40px 20px;
+      line-height: 1.65;
+      padding: 45px 20px;
     }
     header {
       text-align: center;
-      max-width: 700px;
+      max-width: 680px;
       margin: 0 auto 60px;
     }
     header h1 {
       font-size: 2rem;
-      letter-spacing: 2px;
+      letter-spacing: 3px;
       text-transform: uppercase;
       font-weight: normal;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     header p {
       font-family: -apple-system, BlinkMacSystemFont, sans-serif;
@@ -32,15 +32,15 @@
     }
     .gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 50px;
-      max-width: 1100px;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 48px;
+      max-width: 1120px;
       margin: 0 auto;
     }
     .art-card {
-      background: #fff;
-      padding: 20px;
-      border: 1px solid #eceae4;
+      background: #ffffff;
+      padding: 22px;
+      border: 1px solid #eae7e0;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -49,48 +49,57 @@
       width: 100%;
       height: auto;
       display: block;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
     .art-title {
-      font-size: 1.25rem;
+      font-size: 1.3rem;
+      font-weight: normal;
       margin-bottom: 6px;
     }
     .art-specs {
       font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.5px;
       color: #777;
       margin-bottom: 14px;
     }
     .art-story {
       font-size: 0.95rem;
       color: #444;
-      margin-bottom: 22px;
+      margin-bottom: 24px;
     }
     .btn {
-      display: inline-block;
+      display: block;
+      width: 100%;
       text-align: center;
       text-decoration: none;
       font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       letter-spacing: 1.5px;
       text-transform: uppercase;
-      padding: 13px 20px;
+      padding: 14px 20px;
       border: 1px solid #1c1c1c;
       color: #1c1c1c;
-      transition: all 0.2s ease;
+      transition: all 0.25s ease;
     }
     .btn:hover {
       background-color: #1c1c1c;
-      color: #fff;
+      color: #ffffff;
     }
     footer {
       text-align: center;
       margin-top: 80px;
+      padding-top: 30px;
+      border-top: 1px solid #eae7e0;
       font-family: -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 0.85rem;
-      color: #888;
+      color: #777;
     }
-    footer a { color: #1c1c1c; text-decoration: none; }
+    footer a {
+      color: #1c1c1c;
+      text-decoration: none;
+      border-bottom: 1px solid #1c1c1c;
+    }
   </style>
 </head>
 <body>
@@ -102,29 +111,54 @@
 
   <main class="gallery">
 
-    <!-- ARTWORK 1 -->
+    <!-- PAINTING 1 -->
     <div class="art-card">
       <div>
-        <img src="painting1.jpg" alt="Rama Gambit" />
-        <h2 class="art-title">Rama Gambit</h2>
-        <p class="art-specs">Acrylic on Canvas • 38 × 54 inches • Original</p>
-        <p class="art-story">A detailed narrative exploration of strategy, devotion, and timeless heritage rendered in rich acrylic layers.</p>
+        <img src="vishnu.jpg" alt="Dashavatar" />
+        <h2 class="art-title">Dashavatar</h2>
+        <p class="art-specs">Acrylic on Canvas • 36 × 54 inches • Original</p>
+        <p class="art-story">Lord Vishnu enthroned upon Sheshnag across the cosmic ocean, with the ten Dashavataras woven into the serpent's hood as a symbol of eternal balance and creation.</p>
       </div>
-      <!-- Replace 919876543210 with your 10-digit WhatsApp number prefixed by 91 -->
-      <a class="btn" href="https://wa.me'." target="_blank">
+      <a class="btn wa-btn" data-art="Dashavatar (36x54 in)" href="#">
         Price on Request
       </a>
     </div>
 
-    <!-- ARTWORK 2 (Duplicate this block to add more paintings) -->
+    <!-- PAINTING 2 -->
     <div class="art-card">
       <div>
-        <img src="painting2.jpg" alt="Artwork Title Two" />
-        <h2 class="art-title">Artwork Title Two</h2>
-        <p class="art-specs">Acrylic on Stretched Canvas • 38 × 42 inches • Original</p>
-        <p class="art-story">Write a short 2–3 sentence story about the inspiration, symbolism, or mood behind this piece.</p>
+        <img src="rama-gambit.jpg" alt="Ram Gambit" />
+        <h2 class="art-title">Ram Gambit</h2>
+        <p class="art-specs">Acrylic on Canvas • 48 × 36 inches • Original</p>
+        <p class="art-story">The epic clash of the Ramayana reimagined as a strategic game of dharma—where devotion, courage, and destiny meet across the ocean divide.</p>
       </div>
-      <a class="btn" href="https://wa.me'." target="_blank">
+      <a class="btn wa-btn" data-art="Ram Gambit (48x36 in)" href="#">
+        Price on Request
+      </a>
+    </div>
+
+    <!-- PAINTING 3 -->
+    <div class="art-card">
+      <div>
+        <img src="peacock.jpg" alt="A Living Canvas of India: Peacock" />
+        <h2 class="art-title">A Living Canvas of India: Peacock</h2>
+        <p class="art-specs">Acrylic on Canvas • 54 × 38 inches • Original</p>
+        <p class="art-story">A celebration of India's living soul—each feather framing classical dance forms, musical traditions, sacred temple architecture, and timeless folk art.</p>
+      </div>
+      <a class="btn wa-btn" data-art="A Living Canvas of India: Peacock (54x38 in)" href="#">
+        Price on Request
+      </a>
+    </div>
+
+    <!-- PAINTING 4 -->
+    <div class="art-card">
+      <div>
+        <img src="music-melody.jpg" alt="Rhythm & Reverie" />
+        <h2 class="art-title">Rhythm &amp; Reverie</h2>
+        <p class="art-specs">Acrylic on Canvas • Original</p>
+        <p class="art-story">Where day fades into night through music—a quiet moment of escape as melodies rise from vinyl into dancing silhouettes and warm memories.</p>
+      </div>
+      <a class="btn wa-btn" data-art="Rhythm &amp; Reverie" href="#">
         Price on Request
       </a>
     </div>
@@ -135,6 +169,17 @@
     <p>Inquiries &amp; Custom Commissions: <a href="https://instagram.com" target="_blank">@yourusername</a></p>
   </footer>
 
+  <script>
+    // Replace 919876543210 with 91 + your 10-digit WhatsApp number
+    const whatsappNumber = "916351164342";
+
+    document.querySelectorAll(".wa-btn").forEach(button => {
+      const artwork = button.getAttribute("data-art");
+      const message = `Hello Khushi, I would like to inquire about acquiring the original artwork '${artwork}'. Could you please share the pricing, framing status, and insured shipping details?`;
+      button.href = "https://wa.me" + 6351164342 + "?text=" + encodeURIComponent(message);
+      button.target = "_blank";
+    });
+  </script>
+
 </body>
 </html>
-
